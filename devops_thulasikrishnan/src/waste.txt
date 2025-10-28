@@ -1,0 +1,23 @@
+ <h3>Submitted Feedbacks:</h3>
+        <t>
+          <tr>
+            <tbody>
+            <p>a</p>
+              <p>a</p>
+              </tbody>
+          </tr>
+        </table>
+        <ul>
+            {feedbacks.map((feedback, index) => (
+                <li key={index}>{feedback}</li>
+            ))}
+            {feedbacks.map((feedback, index) => (
+                <li key={index}>{userdata.ratings}</li>
+            ))}
+            {feedbacks.map((feedback, index) => (   
+                <li key={index}>{userdata.name}</li>
+            ))}
+            {feedbacks.map((feedback, index) => ( 
+                <li key={index}>{userdata.email}</li>
+            ))}
+            </ul>
